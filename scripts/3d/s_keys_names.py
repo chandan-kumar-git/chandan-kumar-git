@@ -1,0 +1,2 @@
+"""key order, shared by the model (Blender) and the motion (compose.py)"""
+ORDER = ['python', 'typescript', 'javascript', 'java', 'solidity', 'html5', 'css', 'postgresql', 'git', 'react', 'nextdotjs', 'tailwindcss', 'threedotjs', 'vite', 'framer', 'android', 'capacitor', 'zod', 'fastapi', 'flask', 'express', 'nodedotjs', 'springboot', 'docker', 'mongodb', 'mysql', 'supabase', 'pytorch', 'scikitlearn', 'numpy', 'pandas', 'langchain', 'googlegemini', 'jupyter', 'ethereum', 'firebase']
